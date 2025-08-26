@@ -490,6 +490,8 @@ export default function Portfolio() {
                       <Button
                         size="sm"
                         className="neon-glow hover:neon-glow-green transition-all duration-300 relative overflow-hidden group/btn"
+                        onClick={() => window.open(project.demo, '_blank')}
+                        disabled={project.demo === "#"}
                       >
                         <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20 translate-x-[-100%] group-hover/btn:translate-x-[100%] transition-transform duration-500" />
                         <ExternalLink className="mr-2 h-4 w-4 relative z-10" />
